@@ -30,7 +30,7 @@ You choose which of the 3 drafts to edit and send.
 - **Search any professor**: Default is Michael Zhang (Saint Mary's); change name and affiliation to search **any professor** on Google Scholar.
 - **Three tones**: Professional, balanced, and friendly/warm drafts every time.
 - **Human-in-the-Loop**: Review and edit drafts, then explicitly approve before sending.
-- **Gmail sending**: CC, BCC, and file attachments supported; test mode sends to `Michael.Zhang@smu.ca`.
+- **Gmail sending**: CC, BCC, and file attachments supported; test mode sends to test recipient (in this case Zhang.Michael@smu.ca)`.
 - **Sent list**: Emails you send are stored and listed (inbox-style in Gmail UI; expandable in standard UI).
 - **Scheduled send** (Gmail UI): Save a message for later; send or remove from the **Scheduled** view.
 - **Optional steps**: Research summarizer (summarize professor profile), spell/grammar check before send.
